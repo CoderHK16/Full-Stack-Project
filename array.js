@@ -16,5 +16,16 @@ console.log(students);
 students.pop(); //removes the last element of the array
 console.log(students);
 
-students.slice(1,3); //returns a new array with the selected elements
+students.unshift('Luke'); //adds to the beginning of the array
 console.log(students);
+
+students.shift(); //removes the first element of the array
+console.log(students);
+
+console.log(students.includes ('Bob')); //checks if the array includes the selected element 
+console.log(students.includes ('Favor')); //checks if the array includes the selected element 
+
+students.splice(2, 3); //removes the selected element of the array
+console.log(students);
+
+console.log(students.indexOf('Harry')); //returns the index of the selected element
